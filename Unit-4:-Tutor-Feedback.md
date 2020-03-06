@@ -36,4 +36,14 @@ Use Case names are like methods their name needs to start with a verb
 Also the structure of the use case diagram is not correct.  Write Chapter 1 needs to be attached directly to the user for example
 Your class diagram is not correct as you did not use SimpleIO, you had your own GetString in your Book Class.  The classes need to be a different colour to the folder
 
+# Task 4.4 BMI (4.0/5.0)
+| Reason| Deductions| Mark| Comment |
+|---|:-:|:-:|:-:
+| Documentation  |  -1.0 |  4.0 | Poor use case, not test plan |
+| Block Comments  | -1.0 |  3.0 | No Class comments, poor method comment  |
+| Poor Names  | 0  | 4.0   |  Good Naming |
+| Poor Layout  | 0  | 4.0  | Excellent Layout  |
+| Poor Structure  | 0  | 4.0  | Good |
+| Code Not Working  | 0  | 4.0  | Code works fully  |
+
 
