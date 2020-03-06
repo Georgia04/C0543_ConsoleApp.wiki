@@ -44,4 +44,12 @@ Your input method does not ask for the players score by name.
 | Code Not Working  | 0  | 3.5  | Good but not tested well  |
 # Comments
 You have done all the hard work, but have not documented well or tested it well.  You entered the numbers in numeric order so there is no way to know whether the sort worked or not.  You should have entered the numbers in reverse order to test that they have been sorted.
-
+# Task 5.6 Bates Motel  (??/5.0)
+| Reason| Deductions| Mark| Comment |
+|---|:-:|:-:|---|
+| Documentation  |  -1.0 |  4.0 | Screen shots only |
+| Block Comments  |  0 |  3.5 | Good |
+| Poor Names  | 0  | 3.5   |  Good Naming |
+| Poor Layout  | 0  | 3.5  | Good  |
+| Poor Structure  | 0  | 3.5  | Good |
+| Code Not Working  | 0  | 3.5  | Good but not tested well  |
