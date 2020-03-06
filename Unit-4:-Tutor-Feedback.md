@@ -21,7 +21,7 @@ Your first program (4.1) is excellent.
 | Poor Structure  | 0  | 5.0  | Good |
 | Code Not Working  | 0  | 5.0  | Code works fully  |
 
-# Task 4.3 Horror Story (5.0/5.0)
+# Task 4.3 Horror Story (4.0/5.0)
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|:-:
 | Documentation  |  -1.0 |  5.0 | 4.0 |
