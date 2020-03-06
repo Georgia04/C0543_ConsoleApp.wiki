@@ -51,9 +51,8 @@ You have done all the hard work, but have not documented well or tested it well.
 | Block Comments  |  -0.5 |  3.5 | poor class comment |
 | Poor Names  | 0  | 3.5   |  Good Naming |
 | Poor Layout  | 0  | 3.5  | Good  |
-| Poor Structure  | 0  | 3.5  | Good |
+| Poor Structure  | -0.5  | 3.5  | Good |
 | Code Not Working  | -0.5  | 2.5  | mistake in testing not identified  |
 # Comment
 Your use case diagram is very poor, much too complicated.
-Your class diagram shows the use of SimpleIO class but you made no use of it.  You could have simplified your code by using SimpleIO. 
-You did not spot that there is a mistake in the booking of a room
+Your class diagram shows the use of SimpleIO class but you made no use of it.  You could have simplified your code by using SimpleIO. You did not spot that there is a mistake in the booking of a room.  The Book Room method is too large and should be split into two.
