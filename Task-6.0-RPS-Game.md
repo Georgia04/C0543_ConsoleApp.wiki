@@ -9,7 +9,7 @@
 # Class diagram
 ![image](https://user-images.githubusercontent.com/60743148/76080674-b35a4180-5f3a-11ea-8a82-e67808e9b833.png)
 # Test Plan
-Test		    Data          	           Expected              Actual	                  Comment
+Test	 	    Data          	           Expected              Actual	                  Comment
 
 Draw	Player = Rock, Computer = Rock	           Draw	                 Draw	                    OK
 
