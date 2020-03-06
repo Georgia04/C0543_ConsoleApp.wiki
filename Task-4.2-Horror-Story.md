@@ -1,4 +1,4 @@
-# Description This program will run my vhapter 1 and 2 
+# Description This program will run my chapter 1 and 2 
 #Screenshots
 1.![image](https://user-images.githubusercontent.com/60743148/75828329-e89a4000-5d3e-11ea-885f-616641c6c0ca.png)
 
