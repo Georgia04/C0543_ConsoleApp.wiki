@@ -7,6 +7,8 @@
 ![image](https://user-images.githubusercontent.com/60743148/76041811-75333280-5ee6-11ea-97da-9438e72eec4e.png)
 # Use case diagram 
 ![image](https://user-images.githubusercontent.com/60743148/76079935-1fd44100-5f39-11ea-9442-ff52b467155e.png)
+# Class diagram
+![image](https://user-images.githubusercontent.com/60743148/76080001-498d6800-5f39-11ea-9ac7-5c8ded21308f.png)
 
 # Success evaluation: The program runs successfully.
 
