@@ -20,4 +20,15 @@ You have used SimpleIO for some console input, but you should have used it for a
 | Code Not Working  | 0  | 4.5  | One mistake in array index  |
 # Comments
 You have made a simple mistake and your loop counter only goes from 1 to 9 and not 1 to 10
+# Task 5.3  (4.5/5.0)
+| Reason| Deductions| Mark| Comment |
+|---|:-:|:-:|---|
+| Documentation  |  0 |  5.0 | Good |
+| Block Comments  |  0 |  5.0 | Good commenting |
+| Poor Names  | 0  | 5.0   |  Good Naming |
+| Poor Layout  | 0  | 5.0  | Good, but one mistake  |
+| Poor Structure  | 0  | 5.0  | Good |
+| Code Not Working  | 0  | 4.5  | players name missing  |
+# Comments
+Your input method does not ask for the players score by name.
 
