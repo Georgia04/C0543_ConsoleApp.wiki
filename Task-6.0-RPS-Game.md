@@ -9,16 +9,7 @@
 # Class diagram
 ![image](https://user-images.githubusercontent.com/60743148/76080674-b35a4180-5f3a-11ea-8a82-e67808e9b833.png)
 # Test Plan
-Test	Data	Expected	              Actual	                  Comment
-Draw	Player: Rock, computer: Rock	Draw	Draw	Ok
-Win	Player: Rock, computer: Scissors	Win	Win	Ok
-Lose	Player:  Rock, computer:  Paper	Lose	Lose	Ok
-Draw	Player:  Scissors, computer: Scissors	Draw	Draw	Ok
-Win	Player:  Scissors, computer: Paper	Win	Win	Ok
-Lose	Player : Scissors, computer: Rock	Lose	Lose	Ok
-Draw	Player: Paper, computer: Paper	Draw	Draw	Ok
-Win	Player:  Paper, computer: Rock	Win	Win	Ok
-Lose	Player:  Paper, computer: Scissors	Lose	Lose	Ok
+![image](https://user-images.githubusercontent.com/60743148/76081839-51e7a200-5f3d-11ea-9e64-bdd7c8ea023a.png)
 
 
 
